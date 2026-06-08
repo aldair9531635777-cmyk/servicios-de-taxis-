@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sitio de Taxis</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    body{
+        background:#f4f4f4;
+    }
+
+    header{
+        background:#FFD700;
+        color:#821D09;
+        text-align:center;
+        padding:25px;
+    }
+
+    nav{
+        background:#222;
+        padding:15px;
+        text-align:center;
+    }
+
+    nav a{
+        color:#821D09;
+        text-decoration:none;
+        margin:0 15px;
+        font-weight:bold;
+    }
+
+    .hero{
+        height:400px;
+        background:url("fondo.jpeg")
+        center/cover;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        color:#FFA900;
+        text-shadow:2px 2px 5px black;
+    }
+
+    .hero h2{
+        font-size:45px;
+    }
+
+    .contenedor{
+        width:90%;
+        max-width:1200px;
+        margin:auto;
+        padding:40px 0;
+    }
+
+    .servicios{
+        display:flex;
+        flex-wrap:wrap;
+        gap:20px;
+        justify-content:center;
+    }
+
+    .tarjeta{
+        background:white;
+        width:300px;
+        border-radius:10px;
+        overflow:hidden;
+        box-shadow:0 3px 10px rgba(0,0,0,0.2);
+    }
+
+    .tarjeta img{
+        width:100%;
+        height:200px;
+        object-fit:cover;
+    }
+
+    .tarjeta h3{
+        padding:15px;
+        color:#4D0B0B;
+    }
+
+    .tarjeta p{
+        padding:0 15px 15px;
+    }
+
+    .boton{
+        display:inline-block;
+        background:#FFD700;
+        color:#2E0005;
+        text-decoration:none;
+        padding:12px 20px;
+        border-radius:5px;
+        margin:20px 0;
+        font-weight:bold;
+    }
+
+    footer{
+        background:#222;
+        color:white;
+        text-align:center;
+        padding:20px;
+        margin-top:20px;
+    }
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🚖 Sitio de Taxi "EL CUÑADO"</h1>
+    <p>Viajes seguros, rápidos y confiables</p>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Servicios</a>
+    <a href="#">Tarifas</a>
+    <a href="#">Contacto</a>
+</nav>
+
+<section class="hero">
+    <h2>Tu servivio seguro y rapido.</h2>
+</section>
+
+<div class="contenedor">
+
+    <h2 style="text-align:center; margin-bottom:30px;">Nuestros Servicios</h2>
+
+    <div class="servicios">
+
+        <div class="tarjeta">
+            <img src="especial.jpeg" alt="Servicio urbano">
+            <h3>Servicio especial</h3>
+            <p>llamar o mandar mensaje y mandar su ubicacion su precio varia entre de 20 pesos a 50 pesos.</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="colectivo.jpeg" alt="Viajes largos">
+            <h3>Servicio colectivo </h3>
+            <p>$13</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="todas horas.jpeg" alt="Servicio 24 horas">
+            <h3>Servicio 24/7</h3>
+            <p>Disponibles las 24 horas del día.</p>
+        </div>
+
+    </div>
+
+    <div style="text-align:center;">
+        <a href="#" class="boton">Solicitar taxi al 9531635777</a>
+    </div>
+
+</div>
+
+<footer>
+    <p>|cultura digital 2 |Reyes Reyes Diego Aldair</p>
+</footer>
+
+</body>
+</html>
